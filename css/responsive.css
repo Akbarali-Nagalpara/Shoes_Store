@@ -1,0 +1,382 @@
+@media only screen and (max-width:1120px) {
+
+
+    /* ------------------------------ nav bar ------------------------------------------------ */
+
+    .container {
+        max-width: 100%;
+        width: 90%;
+        margin: 0 auto;
+    }
+
+
+    /* ----------------------- s-nav ---------------------------- */
+
+
+    .container-2 {
+        max-width: 100%;
+        width: 90%;
+        margin: 20px auto;
+        /* display: none; */
+    }
+
+    .s-nav-1 {
+        width: 30%;
+    }
+
+    .s-nav-main {
+        width: 70%;
+    }
+
+
+
+
+
+
+
+    /* ----------------------- t-nav ---------------------------- */
+
+    .container-3 {
+        /* display: none; */
+        height: auto;
+    }
+
+
+
+
+
+    /* ----------------------------------- background img part------------------------------------- */
+
+
+    .back-img-1 {
+        width: 100%;
+    }
+
+    /* <!-- ---------------------------- shose first part ------------------------------------- --> */
+
+    .container-5 {
+        max-width: 100%;
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .shose-cart {
+        max-width: 200px;
+        height: 220px;
+    }
+
+    .shose-img {
+        max-width: 180px;
+        width: 100%;
+    }
+
+    .shose-pera {
+        bottom: 24%;
+    }
+
+    .shose-orenga-pera {
+        bottom: 24%;
+    }
+
+
+    /* <!-- ----------------------------shose-s- big-part ------------------------------------- -- */
+
+    .container-6 {
+        max-width: 100%;
+        width: 90%;
+        margin: 0 auto;
+        margin-top: 70px;
+    }
+
+    .shose-big-img {
+        /* max-width: 50vw; */
+        margin-bottom: 10px;
+    }
+
+    .shose-big-part {
+        margin-bottom: 40px;
+    }
+
+    /* .shose-big-head {
+        /* font-size: 2.5vw; */
+
+
+
+    /* <!-- ---------------------------- shose third part ------------------------------------- --> */
+
+    .container-7 {
+        max-width: 100%;
+        width: 90%;
+        margin: 0 auto;
+        margin-top: 70px;
+    }
+
+    .shose-t-cart {
+        max-width: 200px;
+        position: relative;
+    }
+
+    .shose-t-img {
+        max-width: 180px;
+    }
+
+
+    /* <!-- ---------------------------- shose four part -----------------------------------> */
+    .container-8 {
+        max-width: 100%;
+        width: 90%;
+        margin: 0 auto;
+        margin-top: 100px;
+    }
+
+    .shose-four-cart {
+        max-width: 300px;
+
+    }
+
+    .shose-four-img {
+        max-width: 300px;
+
+    }
+
+    .shose-four-head {
+        font-size: 14px;
+    }
+
+
+
+    /* <!-- ---------------------------- shose eight part ------------------------------------- -->*/
+
+
+    .container-10 {
+        max-width: 100%;
+        width: 90%;
+        margin: 0 auto;
+        margin-top: 70px;
+        margin-bottom: 30px;
+    }
+
+    .shose-eight-cart {
+        max-width: 320px;
+        /* width: 100%; */
+    }
+
+    .shose-eight-img {
+        max-width: 320px;
+        /* width: 100%; */
+    }
+
+
+
+
+
+    /* <!-- ---------------------------- footer part ------------------------------------- --> */
+
+
+
+    .footer {
+        background-color: #252525;
+        height: 100%;
+        margin-top: 50px;
+    }
+
+    .container-11 {
+        max-width: 100%;
+        width: 90%;
+        margin: 0 auto;
+        padding-top: 45px;
+    }
+
+    .container-last {
+        max-width: 100%;
+        width: 90%;
+        margin: 1px auto;
+    }
+
+
+}
+
+
+
+@media only screen and (max-width:550px) {
+
+
+    /* ----------------------- s-nav ---------------------------- */
+    .s-nav-main {
+        flex-direction: column;
+        transition: all 0.6s ease-out;
+
+    }
+
+    .s-nav-2 {
+        flex-direction: column;
+        /* flex-wrap: wrap; */
+        order: 2;
+        margin-left: 30px;
+    }
+
+    .s-nav-3 {
+        flex-direction: column;
+        order: 1;
+    }
+
+    .s-nav-search {
+        width: 40vw;
+    }
+
+    .s-search-icon {
+        left: 130px;
+    }
+
+    .s-nav-icon {
+        margin-left: 30px;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .h-nav {
+        height: 79px;
+    }
+
+    .v-nav {
+        opacity: 0;
+        position: absolute;
+        transition: all 0.2s ease-out;
+
+    }
+
+
+
+
+    /* ----------------------- t-nav ---------------------------- */
+
+
+    .t-nav {
+        gap: 10px;
+    }
+
+
+    /* ----------------------------------- background img part------------------------------------- */
+
+
+
+    .back-img-1 {
+        height: 40vh;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        width: 100vw;
+    }
+
+    .back-img-head {
+        font-size: 25px;
+    }
+
+    .back-img-pera {
+        font-size: 12px;
+        width: 90%;
+    }
+
+    .back-img-btn {
+        margin-top: 20px;
+    }
+
+    /* <!-- ---------------------------- shose third part ------------------------------------- --> */
+
+    .shose-t-des {
+        font-size: 3vw;
+    }
+
+
+
+
+
+
+
+    /* <!-- ---------------------------- shose four part -----------------------------------> */
+
+
+    .shose-four-head {
+        font-size: 5vw;
+    }
+
+    /* <!-- ----------------------------shose-s- big-part ------------------------------------- -- */
+
+
+    .shose-big-img {
+        max-width: 80vw;
+    }
+
+    .shose-big-head {
+        font-size: 5vw;
+    }
+
+
+    /* <!-- ---------------------------- shose back img  six part ------------------------------------- --> */
+
+
+    .back-img-2 {
+        height: 40vh;
+    }
+
+    .shose-six-head {
+        font-size: 25px;
+    }
+
+
+    /* <!-- ---------------------------- shose eight part ------------------------------------- -->*/
+
+
+    .shose-eight-cart {
+        margin-bottom: 50px;
+    }
+
+    .shose-eight-head {
+        font-size: 6vw;
+    }
+
+
+
+    /* ---------------------------------footer--------------------------------- */
+
+    .footer {
+        height: 100%;
+    }
+
+    .last-pera {
+        margin-top: 20px;
+    }
+
+    .footer-btn {
+        margin-left: 20px;
+        width: 30vw;
+        padding: 9px 5px;
+        border-radius: 10px;
+    }
+
+    .footer-input {
+        width: 50vw;
+
+    }
+
+}
+
+
+
+
+@media only screen and (max-width:950px) {
+
+
+    /* ----------------------- s-nav ---------------------------- */
+
+    .s-nav-1 {
+        width: 42%;
+    }
+
+    .s-nav-main {
+        width: 58%;
+        gap: 15px;
+    }
+}

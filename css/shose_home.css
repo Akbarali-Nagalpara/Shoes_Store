@@ -1,0 +1,778 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* ------------------------------ nav bar ------------------------------------------------ */
+.container {
+    max-width: 1250px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.shose-nav-bar {
+    background-color: black;
+    padding: 5px 0;
+}
+
+.menus {
+    text-decoration: none;
+    color: #fff;
+    font-size: 12px;
+}
+
+.nav-menu {
+    list-style: none;
+}
+
+/* -------------------------f-nav----------------------------. */
+
+.f-nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.f-nav-1 {
+    display: flex;
+    gap: 20px;
+}
+
+.f-nav-2 {
+    display: flex;
+    gap: 20px;
+}
+
+
+
+/* ----------------------- s-nav ---------------------------- */
+
+.container-2 {
+    max-width: 1240px;
+    width: 100%;
+    margin: 20px auto;
+}
+
+.s-nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.s-nav-1 {
+    width: 40%;
+}
+
+.s-nav-2 {
+    display: flex;
+    gap: 15px;
+}
+
+.s-menus {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.black {
+    color: #000;
+}
+
+.orenga {
+    color: orangered;
+}
+
+
+
+
+
+.s-nav-3 {
+    display: flex;
+    gap: 20px;
+}
+
+.search {
+    position: relative;
+}
+
+.s-nav-search {
+    /* position: absolute; */
+    outline: none;
+    border: 1px solid #363434;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.s-search-icon {
+    position: absolute;
+    left: 160px;
+    top: 5px;
+}
+
+.s-nav-icon {
+    display: flex;
+    gap: 20px;
+}
+
+.s-nav-main {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 60%;
+}
+
+
+
+
+.burger {
+    display: none;
+    position: absolute;
+    cursor: pointer;
+    right: 5%;
+    top: 50px;
+}
+
+.burger-symbole {
+    width: 33px;
+    background-color: #000;
+    height: 2px;
+    margin: 8px 5px;
+}
+
+
+
+
+
+
+/* -------------------------- T-nav--------------------------------------- */
+
+.container-3 {
+    background-color: rgb(236, 236, 236);
+    height: 35px;
+}
+
+
+.t-nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding-top: 4px;
+}
+
+.t-nav .icon {
+    padding-top: 5px;
+}
+
+.t-menu {
+    text-decoration: none;
+    color: #363434;
+    font-size: 14px;
+}
+
+
+.t-nav-1 {
+    display: flex;
+    gap: 10px;
+}
+
+.t-nav-2 {
+    display: flex;
+    gap: 10px;
+}
+
+.t-nav-3 {
+    display: flex;
+    gap: 10px;
+}
+
+.t-nav-4 {
+    display: flex;
+    gap: 10px;
+}
+
+
+
+
+/* ----------------------------------- background img part------------------------------------- */
+
+.container-4 {
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.back-img-1 {
+    /* background: linear-gradient(#100f0f url('../img/Group\ 2159.png')); */
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('../img/Group\ 2159.png');
+
+    height: 90vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* width: 100vw; */
+}
+
+.back-img-head {
+    text-align: center;
+    color: #fff;
+    font-weight: 700;
+    padding-top: 25%;
+}
+
+.back-img-pera {
+    text-align: center;
+    color: #ffffffb5;
+    font-size: 14px;
+}
+
+.back-img-btn {
+    margin-top: 50px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #000;
+    color: #fff;
+    outline: none;
+    border: none;
+}
+
+
+
+
+/* <!-- ---------------------------- shose first part ------------------------------------- --> */
+
+.container-5 {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.shose-f-part {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+
+.shose-cart {
+    /* border: 1px solid red; */
+    max-width: 200px;
+    height: 240px;
+}
+
+.shose-cart-head {
+    width: 90%;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.shose-cart-pera {
+    font-size: 12px;
+    background-color: aliceblue;
+    padding: 5px 0;
+    margin-bottom: 20px;
+}
+
+.shose-cart-link {
+    text-decoration: none;
+    color: #000;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+
+
+.shose-img {
+    max-width: 240px;
+}
+
+.shose-des {
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.shose-price {
+    font-size: 12px;
+    font-weight: 500;
+    color: #5e5b5b;
+}
+
+.shose-post {
+    position: relative;
+}
+
+.shose-pera {
+    position: absolute;
+    z-index: 10;
+    bottom: 14.5%;
+    font-size: 10px;
+    font-weight: 700;
+    background: #fff;
+    padding: 5px 15px;
+}
+
+.shose-orenga-pera {
+    position: absolute;
+    z-index: 10;
+    bottom: 14.5%;
+    font-size: 10px;
+    font-weight: 700;
+    background: orangered;
+    padding: 5px 15px;
+    color: #fff;
+}
+
+.shose-img-icon {
+    position: absolute;
+    z-index: 10;
+    right: 5%;
+    top: 3%;
+    font-size: 22px;
+    background: #fff;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+
+
+
+
+/* <!-- ----------------------------shose-s- big-part ------------------------------------- -- */
+.container-6 {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 70px;
+}
+
+.shose-big {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap
+}
+
+.shose-big-img {
+    max-width: 40vw;
+    margin-bottom: 10px;
+}
+
+.shose-big-head {
+    font-family: 800;
+    margin-bottom: 5px;
+    font-size: 2vw;
+}
+
+.shose-big-pera {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.shose-big-link {
+    font-family: 700;
+    text-decoration: none;
+    color: #000;
+    font-size: 700;
+}
+
+
+/* <!-- ---------------------------- shose third part ------------------------------------- --> */
+
+.container-7 {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 70px;
+}
+
+.shose-t-head-sec {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap
+}
+
+.shose-t-head-icon i {
+    font-size: 20px;
+    padding-right: 20px;
+}
+
+.shose-t-collection {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.shose-t-head {
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.shose-t-cart {
+    max-width: 230px;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.shose-t-img-icon {
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    font-size: 22px;
+    background-color: #fff;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+
+.shose-t-pera {
+    position: absolute;
+    bottom: 60px;
+    font-size: 10px;
+    background-color: #fff;
+    padding: 5px 15px;
+    font-weight: 700;
+}
+
+.shose-t-img {
+    max-width: 230px;
+}
+
+.shose-t-des {
+    font-family: 800;
+    margin-bottom: 5px;
+
+}
+
+
+.shose-t-price {
+    font-size: 12px;
+    font-family: 800;
+    color: #5e5b5b;
+}
+
+
+
+
+
+/* <!-- ---------------------------- shose four part -----------------------------------> */
+
+
+
+.container-8 {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 100px;
+}
+
+.shose-four-part {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.shose-four-cart {
+    max-width: 300px;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.shose-four-img {
+    max-width: 285px;
+    width: 100%;
+}
+
+.shose-four-head {
+    font-weight: 800;
+    font-size: 16px;
+    text-align: center;
+}
+
+.shose-four-link {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.shose-four-link i {
+    font-size: 12px;
+    padding-top: 5px;
+    font-weight: 800;
+}
+
+
+/* <!-- ---------------------------- shose five part ------------------------------------- --> */
+/* same as third part */
+/*  */
+
+
+
+
+/* <!-- ---------------------------- shose back img  six part ------------------------------------- --> */
+
+
+.back-img-2 {
+    /* background: url('../img/Frame\ 2362.png'); */
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('../img/Frame\ 2362.png');
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+
+.container-9 {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20%;
+
+}
+
+.shose-six-head {
+    color: #fff;
+    font-weight: 800;
+}
+
+.shose-six-pera {
+    color: #ffffffb4;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.shose-six-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.shose-six-link span i {
+    font-size: 12px;
+    padding-left: 5px;
+}
+
+
+
+/* <!-- ---------------------------- shose sevan part ------------------------------------- -->
+same as five part
+*/
+.space {
+    margin-bottom: 250px;
+}
+
+
+
+
+
+/* <!-- ---------------------------- shose eight part ------------------------------------- -->*/
+
+
+
+.container-10 {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 70px;
+    margin-bottom: 30px;
+}
+
+.shose-eight-collection {
+    display: flex;
+    justify-content: space-around;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+}
+
+.shose-eight-cart {
+    max-width: 400px;
+    width: 100%;
+}
+
+.shose-eight-img {
+    max-width: 385px;
+    width: 100%;
+}
+
+.shose-eight-head {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.shose-eight-pera {
+    font-size: 12px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.shose-eight-link {
+    display: flex;
+    gap: 15px;
+    text-decoration: none;
+    color: #000;
+    justify-content: center;
+}
+
+.shose-eight-link i {
+    font-size: 13px;
+    padding-top: 3.5px;
+}
+
+
+
+/* <!-- ---------------------------- shose nine part ------------------------------------- --> */
+/* same as seven part */
+
+
+/* <!-- ---------------------------- footer part ------------------------------------- --> */
+
+
+
+.footer {
+    background-color: #252525;
+    height: 70vh;
+}
+
+.container-11 {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 45px;
+}
+
+.footer-flex {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-about {
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+.footer-collection {
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+.footer-custem-service {
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+.footer-support {
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+.footer-about {
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+.footer-signup {
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+.footer-input {
+    background-color: #252525;
+    outline: none;
+    border: 1px solid #fff;
+    padding: 5px 15px;
+    color: #fff;
+}
+
+.footer-btn {
+    background-color: #111010;
+    color: #fff;
+    outline: none;
+    border: none;
+    padding: 7px 10px;
+    font-size: 12px;
+}
+
+.footer-head {
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.footer-pera {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 00;
+    color: #ffffff99;
+}
+
+.footer-social {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-social-link {
+    border: 1px solid #fff;
+    margin-top: 30px;
+    padding: 5px 10px;
+}
+
+.footer-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 25px;
+    margin-bottom: 50px;
+}
+
+.footer-icons a i {
+    font-size: 40px;
+}
+
+.line {
+    border: 1px solid #5e5b5b;
+}
+
+
+.container-last {
+    max-width: 1200px;
+    width: 100%;
+    margin: 35px auto;
+}
+
+.last-part {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+.last-pera {
+    color: #ffffffdd;
+    font-size: 14px;
+    font-weight: 200;
+    margin-bottom: 40px;
+    width: 40%;
+}
+
+.last-sec {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+
+}
+
+.last-link {
+    text-decoration: none;
+    color: #ffffffdd;
+    font-size: 14px;
+    font-weight: 200;
+}
